@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chatbot de Agendamento (Widget)</title>
+  <link rel="stylesheet" href="chatbot.css">
+</head>
+<body>
+
+  <!-- BOTÃO FLUTUANTE -->
+  <div id="chatbot-button">💬</div>
+
+  <!-- JANELA DO CHAT -->
+  <div id="chatbot-window">
+    <div id="chatbot-header">
+      <h4>Assistente de Agendamento</h4>
+      <button id="chatbot-close">✖</button>
+    </div>
+    <div id="chatbot-content">
+      <!-- SEU CHAT ORIGINAL AQUI -->
+      <iframe src="chat.html" id="chatbot-iframe"></iframe>
+    </div>
+  </div>
+
+  <script src="chatbot.js"></script>
+</body>
+</html>

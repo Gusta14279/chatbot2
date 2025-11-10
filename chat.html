@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chatbot de Agendamento (pré-definido)</title>
+    <link rel="stylesheet" href="chat.css" />
+  </head>
+
+  <body>
+    <div class="page">
+      <header>
+        <img
+          src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='36'><rect rx='8' width='36' height='36' fill='%232563eb'/><text x='50%' y='55%' font-size='18' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>AG</text></svg>"
+          alt="logo"
+        />
+        <div>
+          <h1>Assistente de Agendamento — Chatbot (pré-definido)</h1>
+          <div style="font-size:13px;color:var(--muted)">
+            Respostas e perguntas definidas. Sem backend — funciona localmente.
+          </div>
+        </div>
+      </header>
+
+      <div class="layout">
+        <aside class="sidebar">
+          <h2>Perguntas rápidas</h2>
+          <div class="q-list" id="qList"></div>
+
+          <hr style="margin:12px 0;border:none;border-top:1px solid #eef2ff" />
+          <div style="font-size:13px;color:var(--muted)">Ações rápidas</div>
+          <div class="quick-row" style="margin-top:8px">
+            <button class="chip" id="startScheduling">Agendar consulta</button>
+            <button class="chip" id="listAppointments">Minhas consultas</button>
+            <button class="chip" id="clearChat">Limpar chat</button>
+          </div>
+        </aside>
+
+        <main class="chat-card">
+          <div class="messages" id="messages" aria-live="polite"></div>
+
+          <div class="input-area">
+            <input
+              type="text"
+              id="userInput"
+              placeholder="Digite uma pergunta ou escolha uma sugestão..."
+            />
+            <button class="btn" id="sendBtn">Enviar</button>
+          </div>
+
+          <div style="margin-top:8px;font-size:13px;color:var(--muted)">
+            Dica: clique em uma pergunta à esquerda para inserir automaticamente.
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="chat.js"></script>
+  </body>
+</html>
